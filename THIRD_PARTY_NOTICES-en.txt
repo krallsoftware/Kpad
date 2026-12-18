@@ -1,0 +1,24 @@
+KPAD 1.0 — COMPONENT AND ARTWORK NOTICES
+A KRALL project by Roberto Chiminelli — 5 December 2026
+
+APPLICATION CODE
+The project code is distributed under the KRALL Freeware License 1.0, with local identifier LicenseRef-KRALL-Freeware-1.0. This is a proprietary free-use license, not a standard open-source license. The full terms are available in the License tab and supplied with the source code.
+
+MICROSOFT SYSTEM COMPONENTS
+Kpad uses installed Microsoft Windows and .NET Framework APIs and components: Windows Forms, System.Drawing/GDI+, WPF, RichEdit/TOM, printing and system services. Microsoft runtimes, DLLs and font files are neither embedded nor redistributed in this package. They remain subject to their respective Microsoft terms rather than the project license. Microsoft and Windows names identify these components and do not imply project endorsement.
+
+EXTERNAL SOFTWARE LIBRARIES
+The review of source code, compilation references and resources did not identify incorporated software libraries from other applications requiring MIT, BSD, Apache, GPL or LGPL license texts. Calling Microsoft APIs is different from distributing their implementation source. This technical finding does not certify the provenance of every line against all existing code.
+
+INTERNAL ICONS IN VERSION 1.0
+The printer, up/down arrows and open/closed padlocks are redrawn using geometry defined in KpadOriginalIcons.cs, without importing icon-set artwork. They are covered by the application license. The earlier five artworks and compressed printer icon copy are absent from this version's distributed source and resources. No LGPL or MIT terms are assigned to those old images, and no Oxygen-Refit collection is included.
+
+PROGRAM AND .RNT FILE ICONS
+The holder supplied the two KPAD images for this project to replace the previous icon: the blue square for the program and the hexagonal emblem for .rnt documents. The hexagonal version was processed to make the white background transparent; the source package also preserves both supplied original PNGs and the processing details. They are distributed by the holder with the program under the project license, based on the original provenance stated by him. No independent trademark clearance is claimed.
+The old agenda.ico has been removed from this version. Both new icons are embedded in the same executable; no external .ico files are required at runtime.
+
+BRAND LOGO
+The holder supplied the multicolour 3D K logo for the KRALL project. The About window uses a reduced copy embedded in the EXE; the original PNG is retained in the source package. No new library is imported to display it.
+
+USER CONTENT
+Files and images imported by users into their archives are not program resources and are not licensed by the KRALL project.

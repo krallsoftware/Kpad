@@ -1,0 +1,44 @@
+Kpad — guida rapida
+
+ARCHIVI E SICUREZZA
+Apri archivi .rnt o importa TreePad .hjt; puoi anche trascinare i file sulla finestra. Più archivi possono stare in schede, essere affiancati o trasferiti in finestre separate. Trascina le linguette per riordinarle. Il salvataggio crea backup datati accanto al file: per recuperarne uno, aprilo e usa Salva con nome. Il lucchetto gestisce la password; per cambiarla o rimuoverla serve quella attuale. In sola lettura usa Salva con nome per creare una copia modificabile. Su Dropbox e OneDrive lavorate a turno: la sincronizzazione può ritardare gli avvisi di file in uso.
+
+ALBERO E NOTE
+Crea, rinomina, sposta, copia o taglia interi rami. Dal menu destro dell’albero puoi esportare il ramo in HTML, stamparlo in PDF o salvarlo come archivio Kpad. Le esportazioni HTML/Markdown sono leggibili senza password. Carattere, elenchi, evidenziatore e Copia formato modificano il testo. Incolla senza formattazione usa lo stile della nota. Tools inserisce data, ora e righe e ordina alfabeticamente i figli o le righe selezionate. Cerca e sostituisci lavora sull’intero albero, sul ramo o sulla nota; mostra i risultati in griglia. Confronta rileva differenze rispetto a un archivio o backup.
+
+IMMAGINI E TABELLE
+Incolla schermate o inserisci immagini dal menu Immagini. Seleziona un’immagine per ridimensionarla con gli angoli mantenendo le proporzioni, ritagliarla, ruotarla o specchiarla. Il menu Tabelle crea e modifica tabelle; il menu destro delle celle offre selezione, sfondi, allineamento, colonne uguali e adattamento alla nota. Trascina i bordi per cambiare larghezze e altezze.
+
+STAMPA E IMPOSTAZIONI
+Stampa tutto l’archivio, il ramo, la nota o l’indice, con o senza immagini. Configura margini, piè di pagina e interruzioni; l’anteprima progressiva offre una o due pagine e può essere interrotta. Help → Impostazioni contiene Generale (lingua, sessione, backup, immagini e associazione .rnt), Aspetto (font, sfondi e barre) e Stampa (stili dei titoli per cinque livelli). La lingua si applica al riavvio. Il font delle note aggiorna le note modificabili preservando stili e proporzioni delle dimensioni: salva poi l’archivio. Ctrl+rotella cambia solo lo zoom. Trascina le maniglie delle barre per riordinarle; la barra Principale resta visibile.
+
+LICENZA
+Kpad è un progetto KRALL di Roberto Chiminelli. L’uso è gratuito anche per attività professionali e commerciali; le donazioni sono facoltative. La licenza freeware e gli avvisi sono consultabili da Help → Licenza e componenti. La disponibilità dei sorgenti non attribuisce una licenza open source. L’icona del programma è quadrata con sfondo blu; i file .rnt usano l’emblema esagonale trasparente dopo l’associazione da Impostazioni → Generale. Dopo un aggiornamento ripeti Associa i file per aggiornare anche l’icona dei documenti. In Help → Informazioni trovi il logo KRALL, l’email di supporto e il collegamento al sito di Kpad.
+
+Scorciatoia | Comando | Ambito
+Ctrl+N | Nuovo | File
+Ctrl+O | Apri / importa HJT… | File
+Ctrl+S | Salva | File
+Ctrl+Maiusc+S | Salva con nome… | File
+Ctrl+P | Stampa / anteprima… | File
+Ctrl+W | Chiudi archivio | File
+Ctrl+Ins | Nuovo ramo | Albero
+Ctrl+Maiusc+Ins | Nuovo figlio | Albero
+F2 | Rinomina | Albero
+Alt+Up | Sposta su | Albero
+Alt+Down | Sposta giù | Albero
+Alt+Right | Aumenta livello | Albero
+Alt+Left | Riduci livello | Albero
+Ctrl+Maiusc+X | Taglia ramo | Albero
+Ctrl+Maiusc+C | Copia ramo | Albero
+Ctrl+Maiusc+V | Incolla ramo come figlio | Albero
+Ctrl+Y | Ripristina | Modifica
+Ctrl+F | Cerca e sostituisci… | Tools
+F1 | Help | Help
+Ctrl+Z | Annulla ultima modifica | Generale
+Ctrl+X / Ctrl+C / Ctrl+V | Taglia / copia / incolla | Generale
+Ctrl+B / Ctrl+I / Ctrl+U | Grassetto / corsivo / sottolineato | Nelle note
+Ctrl+H | Cerca e sostituisci | Generale
+F3 / Shift+F3 | Risultato successivo / precedente | Generale
+Ctrl+rotella | Zoom di visualizzazione | Albero e note
+Esc | Interrompi o annulla il comando attivo | Generale

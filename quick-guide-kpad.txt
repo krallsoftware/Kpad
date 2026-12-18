@@ -1,0 +1,44 @@
+Kpad — quick guide
+
+ARCHIVES AND SECURITY
+Open .rnt archives or import TreePad .hjt files; you can also drop files onto the window. Open several archives in tabs, tile them, or move them into separate windows. Drag tabs to reorder them. Saving creates dated backups next to the file: open a backup and use Save as to recover it. The padlock manages the password; changing or removing it requires the current password. In read-only mode, use Save as to create an editable copy. Take turns when working on Dropbox or OneDrive: synchronization may delay file-in-use warnings.
+
+TREE AND NOTES
+Create, rename, move, copy or cut entire branches. The tree context menu exports the branch to HTML, prints it to PDF, or saves it as a Kpad archive. HTML/Markdown exports can be read without a password. Font, lists, highlighting and Format painter format the text. Paste without formatting uses the note style. Tools inserts the date, time and separator lines, and sorts child branches or selected text lines alphabetically. Find and replace works across the tree, branch or note and displays results in a grid. Compare shows differences against another archive or backup.
+
+IMAGES AND TABLES
+Paste screenshots or insert images from the Images menu. Select an image to resize it using the corners while preserving its proportions, crop it, rotate it or mirror it. The Tables menu creates and edits tables; the cell context menu offers selection, backgrounds, alignment, equal column widths and fitting to the note. Drag borders to change widths and heights.
+
+PRINTING AND SETTINGS
+Print the entire archive, branch, note or index, with or without images. Set margins, footers and page breaks; progressive preview offers one or two pages and can be stopped. Help → Settings contains General (language, session, backups, images and .rnt association), Appearance (fonts, backgrounds and toolbars), and Print (five levels of heading styles). Language changes take effect on restart. Changing the note font updates editable notes while preserving styles and proportional sizes: then save the archive. Ctrl+mouse wheel changes only the display zoom. Drag toolbar grips to reorder them; the Main toolbar stays visible.
+
+LICENSE
+Kpad is a KRALL project by Roberto Chiminelli. Use is free, including professional and commercial use; donations are optional. The freeware license and notices are available under Help → License and components. Availability of source code does not grant an open-source license. The program icon is square with a blue background; .rnt files use the transparent hexagonal emblem after association from Settings → General. After updating, run Associate files again to update the document icon too. Help → About contains the KRALL logo, support email and a link to the Kpad website.
+
+Shortcut | Command | Context
+Ctrl+N | New | File
+Ctrl+O | Open / import HJT… | File
+Ctrl+S | Save | File
+Ctrl+Shift+S | Save as… | File
+Ctrl+P | Print / preview… | File
+Ctrl+W | Close archive | File
+Ctrl+Ins | New branch | Tree
+Ctrl+Shift+Ins | New child | Tree
+F2 | Rename | Tree
+Alt+Up | Move up | Tree
+Alt+Down | Move down | Tree
+Alt+Right | Increase level | Tree
+Alt+Left | Decrease level | Tree
+Ctrl+Shift+X | Cut branch | Tree
+Ctrl+Shift+C | Copy branch | Tree
+Ctrl+Shift+V | Paste branch as child | Tree
+Ctrl+Y | Redo | Edit
+Ctrl+F | Find and replace… | Tools
+F1 | Help | Help
+Ctrl+Z | Undo last change | General
+Ctrl+X / Ctrl+C / Ctrl+V | Cut / copy / paste | General
+Ctrl+B / Ctrl+I / Ctrl+U | Bold / italic / underline | In notes
+Ctrl+H | Find and replace | General
+F3 / Shift+F3 | Next / previous result | General
+Ctrl+mouse wheel | Display zoom | Tree and notes
+Esc | Stop or cancel the active command | General

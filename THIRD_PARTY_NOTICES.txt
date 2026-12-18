@@ -1,0 +1,24 @@
+KPAD 1.0 — AVVISI SUI COMPONENTI E SULLE IMMAGINI
+Progetto KRALL di Roberto Chiminelli — 5 dicembre 2026
+
+CODICE DELL'APPLICAZIONE
+Il codice del progetto è distribuito con la Licenza Freeware KRALL 1.0, identificatore locale LicenseRef-KRALL-Freeware-1.0. Si tratta di una licenza proprietaria di uso gratuito, non di una licenza open source standard. Il testo completo è consultabile nella linguetta Licenza ed è allegato ai sorgenti.
+
+COMPONENTI DI SISTEMA MICROSOFT
+Kpad usa le API e i componenti installati di Microsoft Windows e .NET Framework: Windows Forms, System.Drawing/GDI+, WPF, RichEdit/TOM, stampa e servizi di sistema. Runtime, DLL Microsoft e file di font non sono incorporati né ridistribuiti da questo pacchetto. Restano soggetti alle rispettive condizioni Microsoft, non alla licenza del progetto. I nomi Microsoft e Windows identificano tali componenti e non indicano una sponsorizzazione del progetto.
+
+LIBRERIE SOFTWARE ESTERNE
+Nella verifica dei sorgenti, dei riferimenti di compilazione e delle risorse non sono state identificate librerie di altri applicativi incorporate che richiedano un testo MIT, BSD, Apache, GPL o LGPL. Il ricorso ad API Microsoft non equivale a distribuire i sorgenti della loro implementazione. Questo esito tecnico non certifica la provenienza di ogni singola riga rispetto a tutto il codice esistente.
+
+ICONE INTERNE DELLA VERSIONE 1.0
+Stampante, frecce su/giù e lucchetti aperto/chiuso sono ridisegnati tramite le forme definite in KpadOriginalIcons.cs, senza importare immagini di raccolte esterne. Sono inclusi nella licenza dell'applicazione. Le precedenti cinque opere grafiche e la copia compressa dell'icona stampante non sono presenti nei sorgenti o nelle risorse distribuite con questa versione. Non viene attribuita loro una licenza LGPL o MIT e non viene inclusa una raccolta Oxygen-Refit.
+
+ICONE DEL PROGRAMMA E DEI FILE .RNT
+Le due immagini KPAD sono fornite dal titolare per questo progetto in sostituzione dell'icona precedente: quadrata blu per il programma, esagonale per i documenti .rnt. La versione esagonale è stata elaborata per rendere trasparente lo sfondo bianco; i sorgenti conservano anche i due PNG originali forniti e i dettagli di elaborazione. Sono distribuite dal titolare con il programma secondo la licenza del progetto, sulla base della provenienza originale da lui indicata. Non si dichiara una verifica indipendente dell'eventuale marchio.
+La vecchia agenda.ico è stata rimossa da questa versione. Le due nuove icone sono incorporate nello stesso eseguibile; non occorrono file .ico esterni per il funzionamento.
+
+LOGO DEL BRAND
+Il logo K multicolore in rilievo 3D è fornito dal titolare per il progetto KRALL. La finestra Informazioni usa una copia ridotta incorporata nell’EXE; il PNG originale è conservato nei sorgenti. Non sono state importate nuove librerie per visualizzarlo.
+
+CONTENUTI DELL'UTENTE
+I file e le immagini importati dall'utente nei propri archivi non sono risorse del programma e non sono concessi in licenza dal progetto KRALL.

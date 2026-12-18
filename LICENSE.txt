@@ -1,0 +1,31 @@
+KPAD — LICENZA FREEWARE KRALL 1.0
+Data: 4 dicembre 2026
+Copyright (c) 2026 Roberto Chiminelli. Tutti i diritti riservati.
+KRALL è il nome del progetto di Roberto Chiminelli; non indica una società distinta.
+
+1. USO GRATUITO
+Roberto Chiminelli concede una licenza non esclusiva per scaricare, installare, eseguire e utilizzare Kpad senza corrispettivo, per fini personali, professionali e commerciali, su uno o più dispositivi. La concessione riguarda i diritti di cui il titolare può disporre. Non è previsto un pagamento per accedere alle funzionalità incluse in questa versione.
+
+2. DONAZIONI FACOLTATIVE
+Le donazioni sono interamente volontarie. Non sono necessarie per scaricare o utilizzare Kpad, non sbloccano funzionalità riservate e non modificano i diritti concessi da questa licenza. Non costituiscono acquisto di una licenza a pagamento né attribuiscono automaticamente assistenza, garanzie o aggiornamenti aggiuntivi.
+
+3. COPIE, SORGENTI E DIRITTI RISERVATI
+È consentito conservare copie del programma per il proprio uso e per il backup. Quando forniti, i sorgenti possono essere consultati, verificati e compilati per il proprio uso. La consegna dei sorgenti non attribuisce una licenza open source.
+Salvo autorizzazione del titolare o diritti inderogabili riconosciuti dalla legge, restano riservati i diritti di modifica, redistribuzione, vendita, sublicenza e pubblicazione di versioni derivate. È consentito condividere il collegamento al canale di distribuzione del progetto. Copyright e testi di licenza devono essere conservati nelle copie consentite.
+
+4. DATI DELL'UTENTE
+Questa licenza non rivendica diritti sui contenuti creati, importati, salvati, stampati o esportati dall'utente e non impone restrizioni sul loro utilizzo. Restano salvi gli eventuali diritti di terzi sui contenuti importati dall'utente.
+
+5. COMPONENTI DI TERZI
+I componenti di Windows e .NET Framework e i font installati nel sistema restano soggetti alle rispettive condizioni. Non sono concessi in licenza da Roberto Chiminelli. Gli avvisi allegati o consultabili nell'applicazione identificano gli eventuali componenti soggetti a condizioni proprie, che prevalgono limitatamente a quei componenti.
+
+6. GARANZIE E RESPONSABILITÀ
+Nei limiti consentiti dalla legge, il programma è fornito nello stato in cui si trova, senza garanzie ulteriori di assenza di errori, disponibilità continua o idoneità a uno scopo particolare. L'utente deve conservare copie di sicurezza dei propri archivi. Non viene promesso un servizio di assistenza o un determinato calendario di aggiornamenti.
+Nessuna disposizione esclude o limita responsabilità non escludibili per legge, incluse quelle per dolo o colpa grave, né pregiudica diritti inderogabili dell'utente.
+
+7. DIRITTI INDEROGABILI E LEGGI APPLICABILI
+Restano salvi i diritti riconosciuti inderogabilmente dalla legge applicabile, inclusi, quando ne ricorrono le condizioni, copia di riserva, osservazione o studio del funzionamento e interoperabilità. Questa licenza non intende vietare attività che la legge consente senza possibilità di deroga contrattuale.
+Si applica la legge italiana, senza privare l'utente di tutele inderogabili eventualmente applicabili. Non è stabilito un foro esclusivo in deroga ai diritti dell'utente.
+Se una disposizione non è applicabile, le restanti continuano a valere nei limiti consentiti dalla legge.
+
+Testo di riferimento: versione italiana. La traduzione inglese è fornita per comodità e non limita i diritti inderogabili dell'utente.

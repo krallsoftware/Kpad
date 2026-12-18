@@ -1,0 +1,31 @@
+KPAD — KRALL FREEWARE LICENSE 1.0
+Date: 4 December 2026
+Copyright (c) 2026 Roberto Chiminelli. All rights reserved.
+KRALL is the name of Roberto Chiminelli's project; it does not identify a separate company.
+
+1. FREE USE
+Roberto Chiminelli grants a non-exclusive license to download, install, run and use Kpad free of charge for personal, professional and commercial purposes on one or more devices. This grant applies to the rights the holder is entitled to license. No payment is required to access the features included in this version.
+
+2. OPTIONAL DONATIONS
+Donations are entirely voluntary. They are not required to download or use Kpad, do not unlock restricted features and do not change the rights granted by this license. They do not purchase a paid license or automatically grant additional support, warranties or updates.
+
+3. COPIES, SOURCE CODE AND RESERVED RIGHTS
+You may keep copies of the program for your own use and for backup. Where supplied, source code may be read, inspected and compiled for your own use. Providing source code does not grant an open-source license.
+Unless the holder authorizes otherwise, or mandatory law grants the right, modification, redistribution, sale, sublicensing and publication of derivative versions remain reserved. You may share a link to the project's distribution channel. Copyright and license notices must be retained in permitted copies.
+
+4. USER DATA
+This license claims no rights over content created, imported, saved, printed or exported by the user and places no restrictions on its use. Any third-party rights in content imported by the user remain unaffected.
+
+5. THIRD-PARTY COMPONENTS
+Windows and .NET Framework components and fonts installed on the system remain subject to their respective terms. They are not licensed by Roberto Chiminelli. Notices supplied with or accessible within the application identify any components with separate terms, which prevail solely for those components.
+
+6. WARRANTIES AND LIABILITY
+To the extent permitted by law, the program is provided as is, without additional warranties of being error-free, continuously available or suitable for a particular purpose. Users must keep backups of their archives. No support service or specific update schedule is promised.
+Nothing excludes or limits liability that cannot lawfully be excluded or limited, including liability for intentional misconduct or gross negligence, or affects the user's mandatory rights.
+
+7. MANDATORY RIGHTS AND APPLICABLE LAW
+Non-waivable rights under applicable law remain unaffected, including, where their conditions apply, backup copying, observation or study of operation and interoperability. This license does not prohibit activities that the law permits without allowing contractual restrictions.
+Italian law applies without depriving the user of any applicable mandatory protections. No exclusive jurisdiction is imposed contrary to the user's rights.
+If a provision cannot be applied, the remaining provisions continue to apply to the extent permitted by law.
+
+The Italian text is the reference version. This English translation is provided for convenience and does not limit the user's mandatory rights.
